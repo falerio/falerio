@@ -15,15 +15,15 @@
 
 ### 👋 About Me
 
-- 💻 Senang membuat aplikasi web
-- 🔭 Sedang mengerjakan aplikasi kasir & manajemen stok
+- 💻 I enjoy building web applications
+- 🔭 Currently working on a point-of-sale & inventory management app
 - 📫 Email: **laudytumimomor@gmail.com**
 
 ### ⚡ Currently
 
 ```javascript
 const falerio = {
-  building: ["Aplikasi Kasir (POS)", "Admin Panel"],
+  building: ["POS & Inventory App", "Admin Panel"],
   stack: ["React", "Node.js", "Firebase"],
 };
 ```
@@ -76,7 +76,7 @@ const falerio = {
 
 <p align="center">
   <a href="mailto:laudytumimomor@gmail.com"><img src="https://img.shields.io/badge/Email-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/falerio-tumimomor"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
 <!-- ============ FOOTER ============ -->
