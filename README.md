@@ -38,25 +38,14 @@ React   Node.js   Firebase   JavaScript
 <!-- ===================== PROJECTS ===================== -->
 <h3 align="center">Projects</h3>
 
-<!-- Ganti NAMA-REPO dengan nama repository kamu yang sebenarnya -->
 <p align="center">
-  <a href="https://github.com/falerio/NAMA-REPO-1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=falerio&repo=NAMA-REPO-1&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&hide_border=true" />
-  </a>
-  <a href="https://github.com/falerio/NAMA-REPO-2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=falerio&repo=NAMA-REPO-2&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&hide_border=true" />
-  </a>
+  <a href="https://falerio.github.io"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20falerio.github.io-Visit%20Website-161b22?style=for-the-badge&labelColor=0d1117&color=58a6ff" /></a>
 </p>
 
 <br/>
 
 <!-- ===================== STATS ===================== -->
 <h3 align="center">GitHub Activity</h3>
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=falerio&show_icons=true&bg_color=00000000&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff&hide_border=true&hide_rank=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=falerio&layout=compact&bg_color=00000000&title_color=58a6ff&text_color=8b949e&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=falerio&background=00000000&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9" />
